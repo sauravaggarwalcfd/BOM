@@ -1,0 +1,1 @@
+"""BOM Manager Backend Application."""
